@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:39:40.605856+00:00",
+  "updatedAt": "2026-11-30T08:38:03.364295+00:00",
   "creators": [
     {
       "name": "雪明みてん@道産子VTuber",
@@ -118,6 +118,12 @@
       "avatar": "https://yt3.ggpht.com/-LgyglHnhZ_64Yo7NuJ3cS3Zd_XhGb2mYZK3K6q-D3ng-QrYKqOc9dsvsIGvHpAlbh3hI8tPtA=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "spyTmHQdJ0k",
+          "title": "天城リクト、復帰【体調管理】【筋トレ】",
+          "thumbnail": "https://i.ytimg.com/vi/spyTmHQdJ0k/hqdefault.jpg?v=6b0cd61e",
+          "publishedAt": "2026-11-30T01:49:17Z"
+        },
+        {
           "id": "7t42VUzKH74",
           "title": "プリンを壊さないコツは優しさ？ #リズム天国 #vtuber #ゲーム実況",
           "thumbnail": "https://i.ytimg.com/vi/7t42VUzKH74/hqdefault.jpg",
@@ -158,18 +164,21 @@
           "title": "【雑談】全BINGO達成耐久！！ #雑談 #男性vtuber #縦型配信",
           "thumbnail": "https://i.ytimg.com/vi/AfjI6S2cn28/hqdefault.jpg",
           "publishedAt": "2026-11-04T12:08:16Z"
-        },
-        {
-          "id": "uSHmeT4xhzg",
-          "title": "天城リクトの性格が丸わかり！？【Refind Self: 性格診断ゲーム】",
-          "thumbnail": "https://i.ytimg.com/vi/uSHmeT4xhzg/hqdefault.jpg",
-          "publishedAt": "2026-11-04T02:57:32Z"
         }
       ],
       "shorts": [],
       "live": false,
       "liveBroadcast": null,
-      "upcoming": []
+      "upcoming": [
+        {
+          "id": "spyTmHQdJ0k",
+          "title": "天城リクト、復帰【体調管理】【筋トレ】",
+          "thumbnail": "https://i.ytimg.com/vi/spyTmHQdJ0k/hqdefault.jpg?v=6b0cd61e",
+          "scheduledStartTime": "2026-11-30T12:00:00Z",
+          "actualStartTime": null,
+          "concurrentViewers": null
+        }
+      ]
     },
     {
       "name": "三毛猫わらび🐈🥦",
