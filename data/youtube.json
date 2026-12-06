@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:45:42.278843+00:00",
+  "updatedAt": "2026-12-06T20:40:40.232326+00:00",
   "creators": [
     {
       "name": "雪明みてん@道産子VTuber",
@@ -118,8 +118,14 @@
         {
           "id": "xxozXLXLpqA",
           "title": "【雀魂】元雀聖の男性Vtuberが考えてること全部話す【段位戦】",
-          "thumbnail": "https://i.ytimg.com/vi/xxozXLXLpqA/hqdefault.jpg?v=6b14be15",
-          "publishedAt": "2026-12-06T01:44:49Z"
+          "thumbnail": "https://i.ytimg.com/vi/xxozXLXLpqA/hqdefault.jpg",
+          "publishedAt": "2026-12-06T15:04:11Z"
+        },
+        {
+          "id": "PqbMXALQSfA",
+          "title": "【縦型】元雀聖の男性Vtuberが考えてること全部話す【雀魂段位戦】",
+          "thumbnail": "https://i.ytimg.com/vi/PqbMXALQSfA/hqdefault.jpg?v=6b1549d6",
+          "publishedAt": "2026-12-06T14:04:34Z"
         },
         {
           "id": "8L-S5q49kG0",
@@ -132,12 +138,6 @@
           "title": "【縦型】だれでも気軽にお話しできる配信です【男性Vtuber】",
           "thumbnail": "https://i.ytimg.com/vi/6I9iwQXK0iM/hqdefault.jpg",
           "publishedAt": "2026-12-06T01:03:47Z"
-        },
-        {
-          "id": "PqbMXALQSfA",
-          "title": "【縦型】だれでも気軽にお話しできる配信です【男性Vtuber】",
-          "thumbnail": "https://i.ytimg.com/vi/PqbMXALQSfA/hqdefault.jpg?v=6b1408fa",
-          "publishedAt": "2026-12-05T12:52:10Z"
         },
         {
           "id": "_po-Z3wapBo",
@@ -167,16 +167,7 @@
       "shorts": [],
       "live": false,
       "liveBroadcast": null,
-      "upcoming": [
-        {
-          "id": "xxozXLXLpqA",
-          "title": "【雀魂】元雀聖の男性Vtuberが考えてること全部話す【段位戦】",
-          "thumbnail": "https://i.ytimg.com/vi/xxozXLXLpqA/hqdefault.jpg?v=6b14be15",
-          "scheduledStartTime": "2026-12-06T12:00:00Z",
-          "actualStartTime": null,
-          "concurrentViewers": null
-        }
-      ]
+      "upcoming": []
     },
     {
       "name": "三毛猫わらび🐈🥦",
