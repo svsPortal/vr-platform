@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:42:51.942431+00:00",
+  "updatedAt": "2026-12-09T11:38:19.608007+00:00",
   "creators": [
     {
       "name": "雪明みてん@道産子VTuber",
@@ -116,16 +116,16 @@
       "avatar": "https://yt3.ggpht.com/-LgyglHnhZ_64Yo7NuJ3cS3Zd_XhGb2mYZK3K6q-D3ng-QrYKqOc9dsvsIGvHpAlbh3hI8tPtA=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "HhdWSF_Zmno",
+          "title": "【初見さん歓迎】1時間だけ雑談！【天城リクト/Vtuber】",
+          "thumbnail": "https://i.ytimg.com/vi/HhdWSF_Zmno/hqdefault.jpg",
+          "publishedAt": "2026-12-09T00:31:27Z"
+        },
+        {
           "id": "OptQS37l9sc",
           "title": "【初見さん歓迎】1時間だけ雑談！【天城リクト/Vtuber】",
           "thumbnail": "https://i.ytimg.com/vi/OptQS37l9sc/hqdefault.jpg?v=6b17f881",
           "publishedAt": "2026-12-08T12:30:57Z"
-        },
-        {
-          "id": "HhdWSF_Zmno",
-          "title": "【初見さん歓迎】1時間だけ雑談！【天城リクト/Vtuber】",
-          "thumbnail": "https://i.ytimg.com/vi/HhdWSF_Zmno/hqdefault.jpg?v=6b17e2f5",
-          "publishedAt": "2026-12-08T12:27:10Z"
         },
         {
           "id": "PqbMXALQSfA",
@@ -177,6 +177,12 @@
       "avatar": "https://yt3.ggpht.com/WdS4Wl7DgOVmZ4lpA3dArA0d3w8fr-XPHvD-QUlt0eUvToTNqNDT18UocQHQOdX9xBDXNDnzNw=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "-Rd7RnUmnWs",
+          "title": "【相棒25/ドラマ】同時視聴🖥️7話 「仰げば尊し」【vtuber】【三毛猫わらび🐈🥦】",
+          "thumbnail": "https://i.ytimg.com/vi/-Rd7RnUmnWs/hqdefault.jpg?v=6b18dc4c",
+          "publishedAt": "2026-12-09T04:42:52Z"
+        },
+        {
           "id": "2IQVvMpKv6I",
           "title": "【雑談】初見さん歓迎！　雑談配信が好きな人が集まる個人Vtuber　ライブ配信中　雑談枠【三毛猫わらび🐈️🥦】【個人vtuber】",
           "thumbnail": "https://i.ytimg.com/vi/2IQVvMpKv6I/hqdefault.jpg",
@@ -217,12 +223,6 @@
           "title": "【switch2】obsでのゲーム画面、映像キャプチャ。画面がまぶしい違和感はこの設定かも！？【HDR】",
           "thumbnail": "https://i.ytimg.com/vi/LaZZFpNXHzA/hqdefault.jpg",
           "publishedAt": "2026-10-03T12:46:05Z"
-        },
-        {
-          "id": "b3_ebGnIA2U",
-          "title": "【#DQM4】完全初見🔰DQMシリーズ初プレイ！体験版で遊んでみる～。【#ドラゴンクエストモンスターズ4】※ネタバレ注意！概要欄必読。",
-          "thumbnail": "https://i.ytimg.com/vi/b3_ebGnIA2U/hqdefault.jpg",
-          "publishedAt": "2026-09-24T04:13:10Z"
         }
       ],
       "shorts": [
@@ -235,7 +235,16 @@
       ],
       "live": false,
       "liveBroadcast": null,
-      "upcoming": []
+      "upcoming": [
+        {
+          "id": "-Rd7RnUmnWs",
+          "title": "【相棒25/ドラマ】同時視聴🖥️7話 「仰げば尊し」【vtuber】【三毛猫わらび🐈🥦】",
+          "thumbnail": "https://i.ytimg.com/vi/-Rd7RnUmnWs/hqdefault.jpg?v=6b18dc4c",
+          "scheduledStartTime": "2026-12-09T11:45:00Z",
+          "actualStartTime": null,
+          "concurrentViewers": null
+        }
+      ]
     }
   ]
 }
