@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:38:19.608007+00:00",
+  "updatedAt": "2026-12-10T03:16:39.593387+00:00",
   "creators": [
     {
       "name": "雪明みてん@道産子VTuber",
@@ -179,8 +179,8 @@
         {
           "id": "-Rd7RnUmnWs",
           "title": "【相棒25/ドラマ】同時視聴🖥️7話 「仰げば尊し」【vtuber】【三毛猫わらび🐈🥦】",
-          "thumbnail": "https://i.ytimg.com/vi/-Rd7RnUmnWs/hqdefault.jpg?v=6b18dc4c",
-          "publishedAt": "2026-12-09T04:42:52Z"
+          "thumbnail": "https://i.ytimg.com/vi/-Rd7RnUmnWs/hqdefault.jpg",
+          "publishedAt": "2026-12-10T01:08:06Z"
         },
         {
           "id": "2IQVvMpKv6I",
@@ -235,16 +235,7 @@
       ],
       "live": false,
       "liveBroadcast": null,
-      "upcoming": [
-        {
-          "id": "-Rd7RnUmnWs",
-          "title": "【相棒25/ドラマ】同時視聴🖥️7話 「仰げば尊し」【vtuber】【三毛猫わらび🐈🥦】",
-          "thumbnail": "https://i.ytimg.com/vi/-Rd7RnUmnWs/hqdefault.jpg?v=6b18dc4c",
-          "scheduledStartTime": "2026-12-09T11:45:00Z",
-          "actualStartTime": null,
-          "concurrentViewers": null
-        }
-      ]
+      "upcoming": []
     }
   ]
 }
