@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:06:14.061594+00:00",
+  "updatedAt": "2026-12-16T08:40:32.378364+00:00",
   "creators": [
     {
       "name": "雪明みてん@道産子VTuber",
@@ -8,6 +8,12 @@
       "subs": "1,010人",
       "avatar": "https://yt3.ggpht.com/yq04JxwFlEfiYRYcV-pv9ajvZO6qvwQzWHcSr5Mxmny0zfDqN5zr5veqm65Agy4r_NtBAxD-hA=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "_TpvI1OqDJ0",
+          "title": "【ひまわりの約束】 #vtuber #新人vtuber #shorts",
+          "thumbnail": "https://i.ytimg.com/vi/_TpvI1OqDJ0/hqdefault.jpg",
+          "publishedAt": "2026-12-16T03:00:33Z"
+        },
         {
           "id": "N7HC5SBF1sY",
           "title": "【 奏 】 #vtuber #新人vtuber  #shorts",
@@ -49,15 +55,15 @@
           "title": "【 #歌枠 】33曲歌いました！【 #karaoke  #雪明みてん #新人Vtuber 】",
           "thumbnail": "https://i.ytimg.com/vi/jxmcPIB6u2M/hqdefault.jpg",
           "publishedAt": "2026-11-02T10:04:20Z"
-        },
-        {
-          "id": "t59uBx-KE9A",
-          "title": "確定演出 既視感 #vtuber #新人vtuber #shorts",
-          "thumbnail": "https://i.ytimg.com/vi/t59uBx-KE9A/hqdefault.jpg",
-          "publishedAt": "2026-10-28T02:50:06Z"
         }
       ],
       "shorts": [
+        {
+          "id": "_TpvI1OqDJ0",
+          "title": "【ひまわりの約束】 #vtuber #新人vtuber #shorts",
+          "thumbnail": "https://i.ytimg.com/vi/_TpvI1OqDJ0/hqdefault.jpg",
+          "publishedAt": "2026-12-16T03:00:33Z"
+        },
         {
           "id": "N7HC5SBF1sY",
           "title": "【 奏 】 #vtuber #新人vtuber  #shorts",
@@ -87,12 +93,6 @@
           "title": "ちがう！ #絶対遵守 #新人vtuber #vtuber #shorts",
           "thumbnail": "https://i.ytimg.com/vi/v0iANhKkY3Y/hqdefault.jpg",
           "publishedAt": "2026-11-04T03:09:09Z"
-        },
-        {
-          "id": "t59uBx-KE9A",
-          "title": "確定演出 既視感 #vtuber #新人vtuber #shorts",
-          "thumbnail": "https://i.ytimg.com/vi/t59uBx-KE9A/hqdefault.jpg",
-          "publishedAt": "2026-10-28T02:50:06Z"
         }
       ],
       "live": false,
@@ -109,8 +109,14 @@
         {
           "id": "OptQS37l9sc",
           "title": "【雑談】1時間限定で話すよ【天城リクト/Vtuber】",
-          "thumbnail": "https://i.ytimg.com/vi/OptQS37l9sc/hqdefault.jpg?v=6b212c06",
-          "publishedAt": "2026-12-15T13:13:43Z"
+          "thumbnail": "https://i.ytimg.com/vi/OptQS37l9sc/hqdefault.jpg",
+          "publishedAt": "2026-12-16T02:31:37Z"
+        },
+        {
+          "id": "RG5_Gmbh-oo",
+          "title": "【雑談】1時間限定で話すよ【天城リクト/Vtuber】",
+          "thumbnail": "https://i.ytimg.com/vi/RG5_Gmbh-oo/hqdefault.jpg?v=6b215113",
+          "publishedAt": "2026-12-15T14:39:15Z"
         },
         {
           "id": "cYIg8QDlnns",
@@ -147,12 +153,6 @@
           "title": "【縦型】だれでも気軽にお話しできる配信です【男性Vtuber】",
           "thumbnail": "https://i.ytimg.com/vi/6I9iwQXK0iM/hqdefault.jpg",
           "publishedAt": "2026-12-06T01:03:47Z"
-        },
-        {
-          "id": "_po-Z3wapBo",
-          "title": "辿り着いた体調管理法とは... #Vtuber #雑談 #体調管理",
-          "thumbnail": "https://i.ytimg.com/vi/_po-Z3wapBo/hqdefault.jpg",
-          "publishedAt": "2026-12-04T08:00:06Z"
         }
       ],
       "shorts": [],
