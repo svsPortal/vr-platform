@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:40:32.378364+00:00",
+  "updatedAt": "2026-12-16T21:11:36.440168+00:00",
   "creators": [
     {
       "name": "雪明みてん@道産子VTuber",
@@ -164,14 +164,14 @@
       "name": "三毛猫わらび🐈🥦",
       "channelId": "UC3bYL1a4b64ZYUy8Ow11H8g",
       "youtube": "https://www.youtube.com/channel/UC3bYL1a4b64ZYUy8Ow11H8g",
-      "subs": "4,720人",
+      "subs": "4,730人",
       "avatar": "https://yt3.ggpht.com/WdS4Wl7DgOVmZ4lpA3dArA0d3w8fr-XPHvD-QUlt0eUvToTNqNDT18UocQHQOdX9xBDXNDnzNw=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
           "id": "70bwRs5GkE8",
           "title": "【相棒25/ドラマ】同時視聴　年末スペシャル 完結篇🖥️8話 「仰げば尊し」【vtuber】【三毛猫わらび🐈🥦】",
-          "thumbnail": "https://i.ytimg.com/vi/70bwRs5GkE8/hqdefault.jpg?v=6b213844",
-          "publishedAt": "2026-12-15T12:47:24Z"
+          "thumbnail": "https://i.ytimg.com/vi/70bwRs5GkE8/hqdefault.jpg?v=6b228e46",
+          "publishedAt": "2026-12-16T13:02:02Z"
         },
         {
           "id": "-Rd7RnUmnWs",
@@ -226,16 +226,7 @@
       ],
       "live": false,
       "liveBroadcast": null,
-      "upcoming": [
-        {
-          "id": "70bwRs5GkE8",
-          "title": "【相棒25/ドラマ】同時視聴　年末スペシャル 完結篇🖥️8話 「仰げば尊し」【vtuber】【三毛猫わらび🐈🥦】",
-          "thumbnail": "https://i.ytimg.com/vi/70bwRs5GkE8/hqdefault.jpg?v=6b213844",
-          "scheduledStartTime": "2026-12-16T11:45:00Z",
-          "actualStartTime": null,
-          "concurrentViewers": null
-        }
-      ]
+      "upcoming": []
     }
   ]
 }
