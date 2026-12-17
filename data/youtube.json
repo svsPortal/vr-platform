@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:22:58.069804+00:00",
+  "updatedAt": "2026-12-17T22:13:27.122016+00:00",
   "creators": [
     {
       "name": "雪明みてん@道産子VTuber",
@@ -110,7 +110,7 @@
           "id": "RG5_Gmbh-oo",
           "title": "【雀魂段位戦】ラス引いたら即終了！？【天城リクト/Vtuber】",
           "thumbnail": "https://i.ytimg.com/vi/RG5_Gmbh-oo/hqdefault.jpg?v=6b23b9b0",
-          "publishedAt": "2026-12-17T12:02:40Z"
+          "publishedAt": "2026-12-17T13:55:17Z"
         },
         {
           "id": "OptQS37l9sc",
@@ -156,15 +156,8 @@
         }
       ],
       "shorts": [],
-      "live": true,
-      "liveBroadcast": {
-        "id": "RG5_Gmbh-oo",
-        "title": "【雀魂段位戦】ラス引いたら即終了！？【天城リクト/Vtuber】",
-        "thumbnail": "https://i.ytimg.com/vi/RG5_Gmbh-oo/hqdefault.jpg?v=6b23b9b0",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-17T12:02:40Z",
-        "concurrentViewers": "4"
-      },
+      "live": false,
+      "liveBroadcast": null,
       "upcoming": []
     },
     {
