@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T06:03:04.532270+00:00",
+  "updatedAt": "2026-12-17T13:22:58.069804+00:00",
   "creators": [
     {
       "name": "雪明みてん@道産子VTuber",
       "channelId": "UCPMbyTlim27DvJtsa3kJHTQ",
       "youtube": "https://www.youtube.com/@Yume_miten",
-      "subs": "1,010人",
+      "subs": "1,020人",
       "avatar": "https://yt3.ggpht.com/yq04JxwFlEfiYRYcV-pv9ajvZO6qvwQzWHcSr5Mxmny0zfDqN5zr5veqm65Agy4r_NtBAxD-hA=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
@@ -107,16 +107,16 @@
       "avatar": "https://yt3.ggpht.com/-LgyglHnhZ_64Yo7NuJ3cS3Zd_XhGb2mYZK3K6q-D3ng-QrYKqOc9dsvsIGvHpAlbh3hI8tPtA=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "RG5_Gmbh-oo",
+          "title": "【雀魂段位戦】ラス引いたら即終了！？【天城リクト/Vtuber】",
+          "thumbnail": "https://i.ytimg.com/vi/RG5_Gmbh-oo/hqdefault.jpg?v=6b23b9b0",
+          "publishedAt": "2026-12-17T12:02:40Z"
+        },
+        {
           "id": "OptQS37l9sc",
           "title": "【雑談】1時間限定で話すよ【天城リクト/Vtuber】",
           "thumbnail": "https://i.ytimg.com/vi/OptQS37l9sc/hqdefault.jpg",
           "publishedAt": "2026-12-16T02:31:37Z"
-        },
-        {
-          "id": "RG5_Gmbh-oo",
-          "title": "【雑談】1時間限定で話すよ【天城リクト/Vtuber】",
-          "thumbnail": "https://i.ytimg.com/vi/RG5_Gmbh-oo/hqdefault.jpg?v=6b215113",
-          "publishedAt": "2026-12-15T14:39:15Z"
         },
         {
           "id": "cYIg8QDlnns",
@@ -156,8 +156,15 @@
         }
       ],
       "shorts": [],
-      "live": false,
-      "liveBroadcast": null,
+      "live": true,
+      "liveBroadcast": {
+        "id": "RG5_Gmbh-oo",
+        "title": "【雀魂段位戦】ラス引いたら即終了！？【天城リクト/Vtuber】",
+        "thumbnail": "https://i.ytimg.com/vi/RG5_Gmbh-oo/hqdefault.jpg?v=6b23b9b0",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-17T12:02:40Z",
+        "concurrentViewers": "4"
+      },
       "upcoming": []
     },
     {
