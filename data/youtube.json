@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:33:51.025764+00:00",
+  "updatedAt": "2026-12-18T12:57:49.366300+00:00",
   "creators": [
     {
       "name": "雪明みてん@道産子VTuber",
@@ -8,6 +8,12 @@
       "subs": "1,020人",
       "avatar": "https://yt3.ggpht.com/yq04JxwFlEfiYRYcV-pv9ajvZO6qvwQzWHcSr5Mxmny0zfDqN5zr5veqm65Agy4r_NtBAxD-hA=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "27K_PDnl7SE",
+          "title": "【記念配信】いろんな記念を一気に！退院＆復帰＆1000人＆誕生日記念！！！！！！【 #雪明みてん #新人Vtuber 】",
+          "thumbnail": "https://i.ytimg.com/vi/27K_PDnl7SE/hqdefault.jpg?v=6b2513b5",
+          "publishedAt": "2026-12-18T11:06:28Z"
+        },
         {
           "id": "2qFOFfDXcgQ",
           "title": "【 secretbase〜君がくれたもの〜】 #vtuber #新人vtuber #shorts",
@@ -49,12 +55,6 @@
           "title": "ちがう！ #絶対遵守 #新人vtuber #vtuber #shorts",
           "thumbnail": "https://i.ytimg.com/vi/v0iANhKkY3Y/hqdefault.jpg",
           "publishedAt": "2026-11-04T03:09:09Z"
-        },
-        {
-          "id": "drIhgFzILvI",
-          "title": "【 #コラボ 】#肝試しオンライン　みんなでホラゲうれしいねぇ・・・ #プロジェクトアルヴィジア 【 #雪明みてん #新人Vtuber 】",
-          "thumbnail": "https://i.ytimg.com/vi/drIhgFzILvI/hqdefault.jpg",
-          "publishedAt": "2026-11-04T03:00:59Z"
         }
       ],
       "shorts": [
@@ -103,7 +103,16 @@
       ],
       "live": false,
       "liveBroadcast": null,
-      "upcoming": []
+      "upcoming": [
+        {
+          "id": "27K_PDnl7SE",
+          "title": "【記念配信】いろんな記念を一気に！退院＆復帰＆1000人＆誕生日記念！！！！！！【 #雪明みてん #新人Vtuber 】",
+          "thumbnail": "https://i.ytimg.com/vi/27K_PDnl7SE/hqdefault.jpg?v=6b2513b5",
+          "scheduledStartTime": "2026-12-20T11:30:00Z",
+          "actualStartTime": null,
+          "concurrentViewers": null
+        }
+      ]
     },
     {
       "name": "天城リクト | Amagi Rikuto",
@@ -112,6 +121,12 @@
       "subs": "2,680人",
       "avatar": "https://yt3.ggpht.com/-LgyglHnhZ_64Yo7NuJ3cS3Zd_XhGb2mYZK3K6q-D3ng-QrYKqOc9dsvsIGvHpAlbh3hI8tPtA=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "FJP_Aep_DzQ",
+          "title": "「はむにぎり」って言いにくいよね？？ #男性vtuber #切り抜き #雑談",
+          "thumbnail": "https://i.ytimg.com/vi/FJP_Aep_DzQ/hqdefault.jpg",
+          "publishedAt": "2026-12-18T08:46:19Z"
+        },
         {
           "id": "RG5_Gmbh-oo",
           "title": "【雀魂段位戦】ラス引いたら即終了！？【天城リクト/Vtuber】",
@@ -153,12 +168,6 @@
           "title": "【男性Vtuber】だれでも気軽にお話しできる配信です【雑談配信】",
           "thumbnail": "https://i.ytimg.com/vi/8L-S5q49kG0/hqdefault.jpg",
           "publishedAt": "2026-12-06T01:23:35Z"
-        },
-        {
-          "id": "6I9iwQXK0iM",
-          "title": "【縦型】だれでも気軽にお話しできる配信です【男性Vtuber】",
-          "thumbnail": "https://i.ytimg.com/vi/6I9iwQXK0iM/hqdefault.jpg",
-          "publishedAt": "2026-12-06T01:03:47Z"
         }
       ],
       "shorts": [],
