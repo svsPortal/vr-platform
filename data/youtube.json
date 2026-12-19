@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:08:23.254639+00:00",
+  "updatedAt": "2026-12-19T05:24:57.903776+00:00",
   "creators": [
     {
       "name": "雪明みてん@道産子VTuber",
@@ -8,6 +8,12 @@
       "subs": "1,020人",
       "avatar": "https://yt3.ggpht.com/yq04JxwFlEfiYRYcV-pv9ajvZO6qvwQzWHcSr5Mxmny0zfDqN5zr5veqm65Agy4r_NtBAxD-hA=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "J8d9v7UePl8",
+          "title": "【雇ってください！！】 #vtuber #新人vtuber #shorts",
+          "thumbnail": "https://i.ytimg.com/vi/J8d9v7UePl8/hqdefault.jpg",
+          "publishedAt": "2026-12-19T02:36:46Z"
+        },
         {
           "id": "27K_PDnl7SE",
           "title": "【記念配信】いろんな記念を一気に！退院＆復帰＆1000人＆誕生日記念！！！！！！【 #雪明みてん #新人Vtuber 】",
@@ -49,15 +55,15 @@
           "title": "お年玉 #vtuber #新人vtuber #shorts #切り抜き",
           "thumbnail": "https://i.ytimg.com/vi/-eGtn1jb9a4/hqdefault.jpg",
           "publishedAt": "2026-11-13T02:50:08Z"
-        },
-        {
-          "id": "v0iANhKkY3Y",
-          "title": "ちがう！ #絶対遵守 #新人vtuber #vtuber #shorts",
-          "thumbnail": "https://i.ytimg.com/vi/v0iANhKkY3Y/hqdefault.jpg",
-          "publishedAt": "2026-11-04T03:09:09Z"
         }
       ],
       "shorts": [
+        {
+          "id": "J8d9v7UePl8",
+          "title": "【雇ってください！！】 #vtuber #新人vtuber #shorts",
+          "thumbnail": "https://i.ytimg.com/vi/J8d9v7UePl8/hqdefault.jpg",
+          "publishedAt": "2026-12-19T02:36:46Z"
+        },
         {
           "id": "2qFOFfDXcgQ",
           "title": "【 secretbase〜君がくれたもの〜】 #vtuber #新人vtuber #shorts",
@@ -93,12 +99,6 @@
           "title": "お年玉 #vtuber #新人vtuber #shorts #切り抜き",
           "thumbnail": "https://i.ytimg.com/vi/-eGtn1jb9a4/hqdefault.jpg",
           "publishedAt": "2026-11-13T02:50:08Z"
-        },
-        {
-          "id": "v0iANhKkY3Y",
-          "title": "ちがう！ #絶対遵守 #新人vtuber #vtuber #shorts",
-          "thumbnail": "https://i.ytimg.com/vi/v0iANhKkY3Y/hqdefault.jpg",
-          "publishedAt": "2026-11-04T03:09:09Z"
         }
       ],
       "live": false,
