@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T12:27:02.942005+00:00",
+  "updatedAt": "2026-12-19T21:27:07.385132+00:00",
   "creators": [
     {
       "name": "雪明みてん@道産子VTuber",
       "channelId": "UCPMbyTlim27DvJtsa3kJHTQ",
       "youtube": "https://www.youtube.com/@Yume_miten",
-      "subs": "1,020人",
+      "subs": "1,030人",
       "avatar": "https://yt3.ggpht.com/yq04JxwFlEfiYRYcV-pv9ajvZO6qvwQzWHcSr5Mxmny0zfDqN5zr5veqm65Agy4r_NtBAxD-hA=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
@@ -122,6 +122,12 @@
       "avatar": "https://yt3.ggpht.com/-LgyglHnhZ_64Yo7NuJ3cS3Zd_XhGb2mYZK3K6q-D3ng-QrYKqOc9dsvsIGvHpAlbh3hI8tPtA=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "5Iv2-y6Av8g",
+          "title": "【雀魂段位戦】ラス引いたら即終了！？【天城リクト/Vtuber】",
+          "thumbnail": "https://i.ytimg.com/vi/5Iv2-y6Av8g/hqdefault.jpg?v=6b269887",
+          "publishedAt": "2026-12-19T14:45:27Z"
+        },
+        {
           "id": "FJP_Aep_DzQ",
           "title": "「はむにぎり」って言いにくいよね？？ #男性vtuber #切り抜き #雑談",
           "thumbnail": "https://i.ytimg.com/vi/FJP_Aep_DzQ/hqdefault.jpg",
@@ -162,12 +168,6 @@
           "title": "【雀魂】元雀聖の男性Vtuberが考えてること全部話す【段位戦】",
           "thumbnail": "https://i.ytimg.com/vi/xxozXLXLpqA/hqdefault.jpg",
           "publishedAt": "2026-12-06T15:04:11Z"
-        },
-        {
-          "id": "8L-S5q49kG0",
-          "title": "【男性Vtuber】だれでも気軽にお話しできる配信です【雑談配信】",
-          "thumbnail": "https://i.ytimg.com/vi/8L-S5q49kG0/hqdefault.jpg",
-          "publishedAt": "2026-12-06T01:23:35Z"
         }
       ],
       "shorts": [],
