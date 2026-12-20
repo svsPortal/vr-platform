@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:15:14.527902+00:00",
+  "updatedAt": "2026-12-20T12:33:25.247781+00:00",
   "creators": [
     {
       "name": "雪明みてん@道産子VTuber",
@@ -9,16 +9,16 @@
       "avatar": "https://yt3.ggpht.com/yq04JxwFlEfiYRYcV-pv9ajvZO6qvwQzWHcSr5Mxmny0zfDqN5zr5veqm65Agy4r_NtBAxD-hA=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "27K_PDnl7SE",
+          "title": "【記念配信】いろんな記念を一気に！退院＆復帰＆1000人＆誕生日記念！！！！！！【 #雪明みてん #新人Vtuber 】",
+          "thumbnail": "https://i.ytimg.com/vi/27K_PDnl7SE/hqdefault.jpg?v=6b2513b5",
+          "publishedAt": "2026-12-20T11:30:32Z"
+        },
+        {
           "id": "J8d9v7UePl8",
           "title": "【雇ってください！！】 #vtuber #新人vtuber #shorts",
           "thumbnail": "https://i.ytimg.com/vi/J8d9v7UePl8/hqdefault.jpg",
           "publishedAt": "2026-12-19T02:36:46Z"
-        },
-        {
-          "id": "27K_PDnl7SE",
-          "title": "【記念配信】いろんな記念を一気に！退院＆復帰＆1000人＆誕生日記念！！！！！！【 #雪明みてん #新人Vtuber 】",
-          "thumbnail": "https://i.ytimg.com/vi/27K_PDnl7SE/hqdefault.jpg?v=6b2513b5",
-          "publishedAt": "2026-12-18T11:06:28Z"
         },
         {
           "id": "2qFOFfDXcgQ",
@@ -101,18 +101,16 @@
           "publishedAt": "2026-11-13T02:50:08Z"
         }
       ],
-      "live": false,
-      "liveBroadcast": null,
-      "upcoming": [
-        {
-          "id": "27K_PDnl7SE",
-          "title": "【記念配信】いろんな記念を一気に！退院＆復帰＆1000人＆誕生日記念！！！！！！【 #雪明みてん #新人Vtuber 】",
-          "thumbnail": "https://i.ytimg.com/vi/27K_PDnl7SE/hqdefault.jpg?v=6b2513b5",
-          "scheduledStartTime": "2026-12-20T11:30:00Z",
-          "actualStartTime": null,
-          "concurrentViewers": null
-        }
-      ]
+      "live": true,
+      "liveBroadcast": {
+        "id": "27K_PDnl7SE",
+        "title": "【記念配信】いろんな記念を一気に！退院＆復帰＆1000人＆誕生日記念！！！！！！【 #雪明みてん #新人Vtuber 】",
+        "thumbnail": "https://i.ytimg.com/vi/27K_PDnl7SE/hqdefault.jpg?v=6b2513b5",
+        "scheduledStartTime": "2026-12-20T11:30:00Z",
+        "actualStartTime": "2026-12-20T11:30:32Z",
+        "concurrentViewers": "35"
+      },
+      "upcoming": []
     },
     {
       "name": "天城リクト | Amagi Rikuto",
