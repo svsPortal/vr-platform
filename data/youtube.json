@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:51:06.795528+00:00",
+  "updatedAt": "2026-12-21T15:42:34.505572+00:00",
   "creators": [
     {
       "name": "雪明みてん@道産子VTuber",
@@ -8,6 +8,24 @@
       "subs": "1,030人",
       "avatar": "https://yt3.ggpht.com/yq04JxwFlEfiYRYcV-pv9ajvZO6qvwQzWHcSr5Mxmny0zfDqN5zr5veqm65Agy4r_NtBAxD-hA=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "jeUuKC6xZwQ",
+          "title": "【 #歌枠 】リハビリで1時間予定でそのあと握手会！【 #雪明みてん #新人Vtuber 】",
+          "thumbnail": "https://i.ytimg.com/vi/jeUuKC6xZwQ/hqdefault.jpg?v=6b28c07d",
+          "publishedAt": "2026-12-21T12:50:01Z"
+        },
+        {
+          "id": "1Hjd4C7xENY",
+          "title": "【 #歌枠 】はっぴーめりくり！【 #karaoke  #雪明みてん #新人Vtuber 】",
+          "thumbnail": "https://i.ytimg.com/vi/1Hjd4C7xENY/hqdefault.jpg?v=6b28c1ea",
+          "publishedAt": "2026-12-21T06:06:32Z"
+        },
+        {
+          "id": "m5z-E8qCUq8",
+          "title": "【 #歌枠 】握手会最終日の声だし【 #karaoke  #雪明みてん #新人Vtuber 】",
+          "thumbnail": "https://i.ytimg.com/vi/m5z-E8qCUq8/hqdefault.jpg?v=6b28c14d",
+          "publishedAt": "2026-12-21T06:03:55Z"
+        },
         {
           "id": "27K_PDnl7SE",
           "title": "【記念配信】いろんな記念を一気に！退院＆復帰＆1000人＆誕生日記念！！！！！！【 #雪明みてん #新人Vtuber 】",
@@ -37,24 +55,6 @@
           "title": "【 奏 】 #vtuber #新人vtuber  #shorts",
           "thumbnail": "https://i.ytimg.com/vi/N7HC5SBF1sY/hqdefault.jpg",
           "publishedAt": "2026-11-27T02:55:26Z"
-        },
-        {
-          "id": "o37LB_g52wU",
-          "title": "【ANIMA】歌枠 切り抜き #vtuber #新人vtuber #shorts",
-          "thumbnail": "https://i.ytimg.com/vi/o37LB_g52wU/hqdefault.jpg",
-          "publishedAt": "2026-11-24T02:50:35Z"
-        },
-        {
-          "id": "TG67bcd3i2U",
-          "title": "かわいい #残酷な天使のテーゼ #vtuber #新人vtuber #shorts",
-          "thumbnail": "https://i.ytimg.com/vi/TG67bcd3i2U/hqdefault.jpg",
-          "publishedAt": "2026-11-17T02:50:22Z"
-        },
-        {
-          "id": "-eGtn1jb9a4",
-          "title": "お年玉 #vtuber #新人vtuber #shorts #切り抜き",
-          "thumbnail": "https://i.ytimg.com/vi/-eGtn1jb9a4/hqdefault.jpg",
-          "publishedAt": "2026-11-13T02:50:08Z"
         }
       ],
       "shorts": [
@@ -81,29 +81,28 @@
           "title": "【 奏 】 #vtuber #新人vtuber  #shorts",
           "thumbnail": "https://i.ytimg.com/vi/N7HC5SBF1sY/hqdefault.jpg",
           "publishedAt": "2026-11-27T02:55:26Z"
-        },
-        {
-          "id": "o37LB_g52wU",
-          "title": "【ANIMA】歌枠 切り抜き #vtuber #新人vtuber #shorts",
-          "thumbnail": "https://i.ytimg.com/vi/o37LB_g52wU/hqdefault.jpg",
-          "publishedAt": "2026-11-24T02:50:35Z"
-        },
-        {
-          "id": "TG67bcd3i2U",
-          "title": "かわいい #残酷な天使のテーゼ #vtuber #新人vtuber #shorts",
-          "thumbnail": "https://i.ytimg.com/vi/TG67bcd3i2U/hqdefault.jpg",
-          "publishedAt": "2026-11-17T02:50:22Z"
-        },
-        {
-          "id": "-eGtn1jb9a4",
-          "title": "お年玉 #vtuber #新人vtuber #shorts #切り抜き",
-          "thumbnail": "https://i.ytimg.com/vi/-eGtn1jb9a4/hqdefault.jpg",
-          "publishedAt": "2026-11-13T02:50:08Z"
         }
       ],
       "live": false,
       "liveBroadcast": null,
-      "upcoming": []
+      "upcoming": [
+        {
+          "id": "m5z-E8qCUq8",
+          "title": "【 #歌枠 】握手会最終日の声だし【 #karaoke  #雪明みてん #新人Vtuber 】",
+          "thumbnail": "https://i.ytimg.com/vi/m5z-E8qCUq8/hqdefault.jpg?v=6b28c14d",
+          "scheduledStartTime": "2026-12-22T11:00:00Z",
+          "actualStartTime": null,
+          "concurrentViewers": null
+        },
+        {
+          "id": "1Hjd4C7xENY",
+          "title": "【 #歌枠 】はっぴーめりくり！【 #karaoke  #雪明みてん #新人Vtuber 】",
+          "thumbnail": "https://i.ytimg.com/vi/1Hjd4C7xENY/hqdefault.jpg?v=6b28c1ea",
+          "scheduledStartTime": "2026-12-25T11:00:00Z",
+          "actualStartTime": null,
+          "concurrentViewers": null
+        }
+      ]
     },
     {
       "name": "天城リクト | Amagi Rikuto",
