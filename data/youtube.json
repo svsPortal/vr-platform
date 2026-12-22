@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:17:07.125332+00:00",
+  "updatedAt": "2026-12-22T23:15:40.014870+00:00",
   "creators": [
     {
       "name": "雪明みてん@道産子VTuber",
@@ -106,8 +106,14 @@
         {
           "id": "5Iv2-y6Av8g",
           "title": "【縦型雑談】クリスマスプレゼント何欲しい？【天城リクト/Vtuber】",
-          "thumbnail": "https://i.ytimg.com/vi/5Iv2-y6Av8g/hqdefault.jpg?v=6b2a7082",
-          "publishedAt": "2026-12-22T13:03:48Z"
+          "thumbnail": "https://i.ytimg.com/vi/5Iv2-y6Av8g/hqdefault.jpg",
+          "publishedAt": "2026-12-22T19:58:43Z"
+        },
+        {
+          "id": "HYGxU8T5P5w",
+          "title": "【縦型雑談】クリスマスプレゼント何欲しい？【天城リクト/Vtuber】",
+          "thumbnail": "https://i.ytimg.com/vi/HYGxU8T5P5w/hqdefault.jpg?v=6b2a955c",
+          "publishedAt": "2026-12-22T15:21:00Z"
         },
         {
           "id": "FJP_Aep_DzQ",
@@ -144,24 +150,11 @@
           "title": "【縦型】元雀聖の男性Vtuberが考えてること全部話す【雀魂段位戦】",
           "thumbnail": "https://i.ytimg.com/vi/PqbMXALQSfA/hqdefault.jpg",
           "publishedAt": "2026-12-07T02:13:09Z"
-        },
-        {
-          "id": "xxozXLXLpqA",
-          "title": "【雀魂】元雀聖の男性Vtuberが考えてること全部話す【段位戦】",
-          "thumbnail": "https://i.ytimg.com/vi/xxozXLXLpqA/hqdefault.jpg",
-          "publishedAt": "2026-12-06T15:04:11Z"
         }
       ],
       "shorts": [],
-      "live": true,
-      "liveBroadcast": {
-        "id": "5Iv2-y6Av8g",
-        "title": "【縦型雑談】クリスマスプレゼント何欲しい？【天城リクト/Vtuber】",
-        "thumbnail": "https://i.ytimg.com/vi/5Iv2-y6Av8g/hqdefault.jpg?v=6b2a7082",
-        "scheduledStartTime": null,
-        "actualStartTime": "2026-12-22T13:03:48Z",
-        "concurrentViewers": "10"
-      },
+      "live": false,
+      "liveBroadcast": null,
       "upcoming": []
     },
     {
