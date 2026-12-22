@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:46:01.984763+00:00",
+  "updatedAt": "2026-12-22T14:17:07.125332+00:00",
   "creators": [
     {
       "name": "雪明みてん@道産子VTuber",
@@ -9,22 +9,22 @@
       "avatar": "https://yt3.ggpht.com/yq04JxwFlEfiYRYcV-pv9ajvZO6qvwQzWHcSr5Mxmny0zfDqN5zr5veqm65Agy4r_NtBAxD-hA=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "m5z-E8qCUq8",
+          "title": "【 #歌枠 】握手会最終日の声だし【 #karaoke  #雪明みてん #新人Vtuber 】",
+          "thumbnail": "https://i.ytimg.com/vi/m5z-E8qCUq8/hqdefault.jpg?v=6b28c14d",
+          "publishedAt": "2026-12-22T12:54:41Z"
+        },
+        {
           "id": "jeUuKC6xZwQ",
           "title": "【 #歌枠 】リハビリで1時間予定でそのあと握手会！【 #雪明みてん #新人Vtuber 】",
-          "thumbnail": "https://i.ytimg.com/vi/jeUuKC6xZwQ/hqdefault.jpg?v=6b28c07d",
-          "publishedAt": "2026-12-21T12:50:01Z"
+          "thumbnail": "https://i.ytimg.com/vi/jeUuKC6xZwQ/hqdefault.jpg",
+          "publishedAt": "2026-12-22T01:25:48Z"
         },
         {
           "id": "1Hjd4C7xENY",
           "title": "【 #歌枠 】はっぴーめりくり！【 #karaoke  #雪明みてん #新人Vtuber 】",
           "thumbnail": "https://i.ytimg.com/vi/1Hjd4C7xENY/hqdefault.jpg?v=6b28c1ea",
           "publishedAt": "2026-12-21T06:06:32Z"
-        },
-        {
-          "id": "m5z-E8qCUq8",
-          "title": "【 #歌枠 】握手会最終日の声だし【 #karaoke  #雪明みてん #新人Vtuber 】",
-          "thumbnail": "https://i.ytimg.com/vi/m5z-E8qCUq8/hqdefault.jpg?v=6b28c14d",
-          "publishedAt": "2026-12-21T06:03:55Z"
         },
         {
           "id": "27K_PDnl7SE",
@@ -87,14 +87,6 @@
       "liveBroadcast": null,
       "upcoming": [
         {
-          "id": "m5z-E8qCUq8",
-          "title": "【 #歌枠 】握手会最終日の声だし【 #karaoke  #雪明みてん #新人Vtuber 】",
-          "thumbnail": "https://i.ytimg.com/vi/m5z-E8qCUq8/hqdefault.jpg?v=6b28c14d",
-          "scheduledStartTime": "2026-12-22T11:00:00Z",
-          "actualStartTime": null,
-          "concurrentViewers": null
-        },
-        {
           "id": "1Hjd4C7xENY",
           "title": "【 #歌枠 】はっぴーめりくり！【 #karaoke  #雪明みてん #新人Vtuber 】",
           "thumbnail": "https://i.ytimg.com/vi/1Hjd4C7xENY/hqdefault.jpg?v=6b28c1ea",
@@ -113,9 +105,9 @@
       "videos": [
         {
           "id": "5Iv2-y6Av8g",
-          "title": "【雀魂段位戦】ラス引いたら即終了！？【天城リクト/Vtuber】",
-          "thumbnail": "https://i.ytimg.com/vi/5Iv2-y6Av8g/hqdefault.jpg?v=6b269887",
-          "publishedAt": "2026-12-19T14:45:27Z"
+          "title": "【縦型雑談】クリスマスプレゼント何欲しい？【天城リクト/Vtuber】",
+          "thumbnail": "https://i.ytimg.com/vi/5Iv2-y6Av8g/hqdefault.jpg?v=6b2a7082",
+          "publishedAt": "2026-12-22T13:03:48Z"
         },
         {
           "id": "FJP_Aep_DzQ",
@@ -161,8 +153,15 @@
         }
       ],
       "shorts": [],
-      "live": false,
-      "liveBroadcast": null,
+      "live": true,
+      "liveBroadcast": {
+        "id": "5Iv2-y6Av8g",
+        "title": "【縦型雑談】クリスマスプレゼント何欲しい？【天城リクト/Vtuber】",
+        "thumbnail": "https://i.ytimg.com/vi/5Iv2-y6Av8g/hqdefault.jpg?v=6b2a7082",
+        "scheduledStartTime": null,
+        "actualStartTime": "2026-12-22T13:03:48Z",
+        "concurrentViewers": "10"
+      },
       "upcoming": []
     },
     {
