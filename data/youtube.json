@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:53:47.937405+00:00",
+  "updatedAt": "2026-12-25T06:22:06.663485+00:00",
   "creators": [
     {
       "name": "雪明みてん@道産子VTuber",
@@ -104,6 +104,12 @@
       "avatar": "https://yt3.ggpht.com/-LgyglHnhZ_64Yo7NuJ3cS3Zd_XhGb2mYZK3K6q-D3ng-QrYKqOc9dsvsIGvHpAlbh3hI8tPtA=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "sfGTtA0XeV8",
+          "title": "【手元配信】天城リクトクリスマス会2026",
+          "thumbnail": "https://i.ytimg.com/vi/sfGTtA0XeV8/hqdefault.jpg?v=6b2d9ca8",
+          "publishedAt": "2026-12-24T22:28:54Z"
+        },
+        {
           "id": "fD0Qa_VrNVM",
           "title": "【#夜間警備 】あの～できれば昼のシフトでお願いしたいんですけど【天城リクト/VTuber】",
           "thumbnail": "https://i.ytimg.com/vi/fD0Qa_VrNVM/hqdefault.jpg",
@@ -144,18 +150,21 @@
           "title": "〇〇に一度屈した個人VTuber #リズム天国 #男性vtuber # #vtuber",
           "thumbnail": "https://i.ytimg.com/vi/cYIg8QDlnns/hqdefault.jpg",
           "publishedAt": "2026-12-11T08:00:20Z"
-        },
-        {
-          "id": "HhdWSF_Zmno",
-          "title": "【初見さん歓迎】1時間だけ雑談！【天城リクト/Vtuber】",
-          "thumbnail": "https://i.ytimg.com/vi/HhdWSF_Zmno/hqdefault.jpg",
-          "publishedAt": "2026-12-09T00:31:27Z"
         }
       ],
       "shorts": [],
       "live": false,
       "liveBroadcast": null,
-      "upcoming": []
+      "upcoming": [
+        {
+          "id": "sfGTtA0XeV8",
+          "title": "【手元配信】天城リクトクリスマス会2026",
+          "thumbnail": "https://i.ytimg.com/vi/sfGTtA0XeV8/hqdefault.jpg?v=6b2d9ca8",
+          "scheduledStartTime": "2026-12-25T12:00:00Z",
+          "actualStartTime": null,
+          "concurrentViewers": null
+        }
+      ]
     },
     {
       "name": "三毛猫わらび🐈🥦",
