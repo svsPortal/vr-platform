@@ -1,20 +1,7 @@
 {
-  "updatedAt": "2026-12-25T06:22:07.659870+00:00",
+  "updatedAt": "2026-12-25T18:47:58.000649+00:00",
   "mode": "review-only",
   "candidates": [
-    {
-      "channelId": "UCNLB3o5TeYPY4istnc2SPBQ",
-      "name": "あづき【個人勢 vtuber】",
-      "description": "",
-      "subs": 1,
-      "avatar": "https://yt3.ggpht.com/Q3Bo2795PXORQ1pyhnb0NqGN3oe9mgaVeCo98HYnkOX3LcqtH3Kz0rPwoP0jouCbKI1SfZH1Sx8=s800-c-k-c0x00ffffff-no-rj",
-      "youtube": "https://www.youtube.com/channel/UCNLB3o5TeYPY4istnc2SPBQ",
-      "signals": [
-        "vtuber",
-        "個人勢"
-      ],
-      "status": "review"
-    },
     {
       "channelId": "UCareHWfm6kCyY_0FzAEBhlw",
       "name": "【 天ノ部 絢夏音 (てのべ あかね) 】 #新人Vtuber ",
@@ -56,19 +43,6 @@
       "status": "review"
     },
     {
-      "channelId": "UCmf4ScC2aqkLO01TjcpQz1g",
-      "name": "ともみ@個人勢Vtuber",
-      "description": "はじめまして☆個人勢Vtuberとして活動しております「ともみ」と申します！\n競馬、雑談、ゲーム実況などの動画をあげていく予定です☆よろしくお願いします☆\n\nTwitter：@vtomomin24\n",
-      "subs": 18,
-      "avatar": "https://yt3.ggpht.com/4GN0zJH-o3fZmiv4zJIYfU0t97xPYD85--C-lpmiUGvabeJEso92CIWIHL_VDaS8ECAjEVComg=s800-c-k-c0x00ffffff-no-rj",
-      "youtube": "https://www.youtube.com/channel/UCmf4ScC2aqkLO01TjcpQz1g",
-      "signals": [
-        "vtuber",
-        "個人勢"
-      ],
-      "status": "review"
-    },
-    {
       "channelId": "UCHrTYfJmqZ0S_zEmFiTPL3A",
       "name": "影柳(Enryu)🏮📄個人Vtuber",
       "description": "華凌という街で\"なんでも屋\"を営んでいる『影柳(えんりゅう)』と申します。以後、お見知り置きを。\n\n\n影柳とは？\n華凌という街で\"なんでも屋\"を営んでいる。\n店主以外にも裏で怪しい仕事を…？\n華凌に来た際には、落とし物から悩み事,相談事まで何でも大歓迎の\"普通\"のなんでも屋に、どうぞ足をお運び下さい🏮\n\n\n↓🏮タグ等一覧🏮↓\nFN→華凌の依頼人\nFM→📄🏮\nFA→#絵んりゅう\nFA(サムネ◎)→#サムネんりゅう\n切り抜き→#影柳依頼報告書\n総合タグ→#柳の影の集い場\n\n\n↓🏮影柳との約束🏮↓\n◆他の方の配信で「影柳」の名前を無闇に出さない\n◆過度な下品な話題はNG\n◆自分本位な話ばかりしない\n◆楽しみながら配信を見る\n◆お客様の居心地の良い場所にしたいので、\n何かあればどんどん言ってください！\n\n\n↓🏮記録🏮↓\n立ち絵公開チャレンジ開始 25.9.14\n立ち絵公開チャレンジ達成 25.9.21\nボイス公開チャレンジ開始 25.9.21\nボイス公開チャレンジ達成 25.9.29\n初配信 25.10.6\n新立ち絵公開チャレンジ開始25.11.9\n新立ち絵お披露目配信 25.12.7\nデビュ",
@@ -93,6 +67,19 @@
       "status": "review"
     },
     {
+      "channelId": "UCmf4ScC2aqkLO01TjcpQz1g",
+      "name": "ともみ@個人勢Vtuber",
+      "description": "はじめまして☆個人勢Vtuberとして活動しております「ともみ」と申します！\n競馬、雑談、ゲーム実況などの動画をあげていく予定です☆よろしくお願いします☆\n\nTwitter：@vtomomin24\n",
+      "subs": 26,
+      "avatar": "https://yt3.ggpht.com/4GN0zJH-o3fZmiv4zJIYfU0t97xPYD85--C-lpmiUGvabeJEso92CIWIHL_VDaS8ECAjEVComg=s800-c-k-c0x00ffffff-no-rj",
+      "youtube": "https://www.youtube.com/channel/UCmf4ScC2aqkLO01TjcpQz1g",
+      "signals": [
+        "vtuber",
+        "個人勢"
+      ],
+      "status": "review"
+    },
+    {
       "channelId": "UCeCgQKVKXCfARPOfh9RSisg",
       "name": "ネコ川志岐@個人勢Vtuber",
       "description": "どうも！異世界からやってきたネコ川　志岐だよ！これからゲーム実況とかをいっぱいしていくぞー！みんなよろしくねー！\n個人勢\nデビュー→9/27\nFA→ネコ川色紙\n",
@@ -102,6 +89,18 @@
       "signals": [
         "vtuber",
         "個人勢"
+      ],
+      "status": "review"
+    },
+    {
+      "channelId": "UC2W0EtMH8tRYZw2DATdcFfg",
+      "name": "[Vtuber準備中]せいな-seinaChannel-",
+      "description": "何もかも初心者の状態から独学でセルフ受肉しようとしてます",
+      "subs": 36,
+      "avatar": "https://yt3.ggpht.com/Zzj8Y57tsFG7-weJtlJNj9jqJkYZT3OW2RsypWFV3Ebd2aEU16_yEGBFt55ka0dGoIokkRu_=s800-c-k-c0x00ffffff-no-rj",
+      "youtube": "https://www.youtube.com/channel/UC2W0EtMH8tRYZw2DATdcFfg",
+      "signals": [
+        "vtuber"
       ],
       "status": "review"
     },
@@ -132,6 +131,18 @@
       "status": "review"
     },
     {
+      "channelId": "UCdHZR2EexLYjoE0Am-oJJgg",
+      "name": "甘眠るな@個人VTuber",
+      "description": "いらっしゃいませ💭⟡.·*.\n甘い夢を貴方にお届け.ᐟ‪甘眠るな（あまねるな）です🎀\nよく喋ってよく歌います🎤🎶\n貴方が良い夢を見られますよう、夢喰館は本日も営業中です👾💭\n\n꒰ SNS ꒱\nＸ（旧Twitter） ➵ https://x.com/ru_ux_xu_n4?s=11\nTikTok ➵ https://www.tiktok.com/@ru_u._.u_na?_r=1&_t=ZS-99YOdlMX2SD\n\n꒰ 夢喰館からのお願い ꒱\n・誰かを傷つけるような発言はしないでください\n・リスナーさん同士での会話は控えてください\n・ネタバレやそう捉えられてしまう内容は書き込まないでください\n・他配信枠でご本人からの言及がない限り \"甘眠るな\" の名前は出さないでください\n・ここに書いたことは誰かに強要、指摘しないでください\n\n夢喰館でのひとときをより素敵なものにしましょうね𓆩❤︎𓆪 \n\n꒰ その他 ꒱\nファンネーム ➵ るにゃっこ\nファンマーク ➵ 👾🎀\n配信タグ ➵ #お砂糖通信たいむ\nFAタグ ➵ #ねるねるにゃーと",
+      "subs": 58,
+      "avatar": "https://yt3.ggpht.com/0IerI0V3ohhICEeOuUgsPSetn12ZGW3XCZMYMZUrAyTnbHO-chHrr2l5uOZLMrKTt8FwZp9VBQ=s800-c-k-c0x00ffffff-no-rj",
+      "youtube": "https://www.youtube.com/channel/UCdHZR2EexLYjoE0Am-oJJgg",
+      "signals": [
+        "vtuber"
+      ],
+      "status": "review"
+    },
+    {
       "channelId": "UCb8slb3tNPcxJwj7q6kJBXA",
       "name": "星宮いつき #新人VTuber",
       "description": "主な活動場所はツイキャス\n↪ https://twitcasting.tv/hoshimiyax\n「雑談・歌枠・ゲームなど」配信しています。\n\n",
@@ -140,20 +151,6 @@
       "youtube": "https://www.youtube.com/channel/UCb8slb3tNPcxJwj7q6kJBXA",
       "signals": [
         "vtuber",
-        "新人v"
-      ],
-      "status": "review"
-    },
-    {
-      "channelId": "UCnU2PO7bOr_pDBq6AbW7hdw",
-      "name": "雨井かえる | 新人VTuber",
-      "description": "こんばんは\n\n「あなたが見たありのままの世界を教えてください。」\n\n個人勢のセルフ受肉VTuber 雨井かえる です。\n雨に井戸の井で\"あまい\"と読みます。\n是非あなたの見たありのままの世界を僕に教えてください。\n\nこれからいろんな方と話し\nいろんな世界を見せられるように頑張りますので\n応援よろしくお願いいたします。\n\nマシュマロいつでも募集しています！\n\n＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝\n\n※初配信 2026/09/26\n\n＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝\nOpening\nanimation： ⁨@amaikaeru_ch⁩  \nmusic：Nice_Old_Tradition | Site：MusMus\n\nEnding\nanimation： ⁨@amaikaeru_ch⁩  \nmusic：Light_Up_Delight | Site：MusMus\n＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝\n\n総合タグ： #雨井かえる\n配信タグ： #雨井みてる\nFAタグ　： #描く雨井\nファンマ：🔑☂\nX：https://x.com/a",
-      "subs": 66,
-      "avatar": "https://yt3.ggpht.com/H5teTDgprjI8SO8TXvDF3WTdfgvtqptCjp7DYHFIHP2pyW5osvL2GTLAOhrOeYZt7Bx1KCC2Tg=s800-c-k-c0x00ffffff-no-rj",
-      "youtube": "https://www.youtube.com/channel/UCnU2PO7bOr_pDBq6AbW7hdw",
-      "signals": [
-        "vtuber",
-        "個人勢",
         "新人v"
       ],
       "status": "review"
@@ -200,7 +197,7 @@
       "channelId": "UCxM7LeWBWmT9E6z1vQ0btXQ",
       "name": "めいぷ@新人Vtuber",
       "description": "カランコロン♪ \n森の奥の小さな夜カフェへようこそ☕🌙\n個人勢VTuberの「めいぷ」です！\n\n毎日がんばるあなたが、夜にふらっと立ち寄ってホッと一息つけるような場所を目指して活動しています。\n\nぜひお店の「常連さん（チャンネル登録）」になって、いつでも遊びに来てくださいね🥞🌿\n\n▼ 営業時間（配信スケジュール） ▼\n21時〜22時ごろ、夜カフェをオープン！\n・まったり雑談配信：みんなでお話ししながらゆったり過ごす時間\n・裏部屋配信：お店の裏部屋でゲーム実況（雀魂・ホラーゲームなど）\n・動画投稿：毎週水曜日のラジオ動画＆配信切り抜きショート動画\n\n※毎週の詳しい営業予定は、X（旧Twitter）にて「今週のメニュー」としてお知らせします！\n\n▼ お店の基本情報・合言葉 ▼\n・名前：めいぷ🥞\n・挨拶 / 合言葉：カランコロン、こんめいぷ！（いつでも使える共通の挨拶です）\n・ファンネーム：常連さん\n\n▼ 各種リンク ▼\n・X（旧Twitter）：https://x.com/pancake_meipu\n（今週のメニューはこちらからチェック！）",
-      "subs": 166,
+      "subs": 167,
       "avatar": "https://yt3.ggpht.com/NljoQDNy9UWEuFQY9dPwDiiL4KHBwhueebFVRrSiTZcuDngOCcXIASRdErG7sYOdSeNJ1gNH46A=s800-c-k-c0x00ffffff-no-rj",
       "youtube": "https://www.youtube.com/channel/UCxM7LeWBWmT9E6z1vQ0btXQ",
       "signals": [
@@ -227,7 +224,7 @@
       "channelId": "UCTavhpEbq7qdNPaj2hJrSzw",
       "name": "阿僧祇サトル(悟り系VTuber)",
       "description": "これはある男が悟りへ至るまでの物語\n\n◎関西弁の悟り系新人VTuber(個人勢) \n◎寺生まれ、デスボシャウト得意\n◎ロック系歌枠、ゲーム実況等を中心に週2~3回配信予定\n◎2026/10/10配信デビュー\n\n［各種タグ］\nファンネーム→小僧（暫定）\n総合タグ→＃阿僧祇サトル\n配信タグ→#阿僧祇説法中\nFAタグ→＃阿僧戯画\n\n一緒に悟りの境地に行こうや\n🙏",
-      "subs": 222,
+      "subs": 223,
       "avatar": "https://yt3.ggpht.com/tcsf19KbnW44jhra4CHehMiKxEpKZut6oj-Szab1U6dpeOaM-simGZUN0MVwwjiHgGdcC1jVukw=s800-c-k-c0x00ffffff-no-rj",
       "youtube": "https://www.youtube.com/channel/UCTavhpEbq7qdNPaj2hJrSzw",
       "signals": [
@@ -241,7 +238,7 @@
       "channelId": "UC1YyTun5pwxRiWE4QRUHUDg",
       "name": "有栖まほ / Arisu maho",
       "description": "インターネットワンダーランド出身の個人Vtuber💜\n\n12月19日にデビュー°˖✧\n\nゲーム・雑談をメインに配信\n\nmam(@Rui_uuura)\ndad(@urumachan00)\n\n",
-      "subs": 263,
+      "subs": 266,
       "avatar": "https://yt3.ggpht.com/-iBQAjvmnZ3Bl2-PHxio7oAJeOZXco0tLeFgepAhtFNtlSboFtAa2lJcmbveDLx1hWnCf-L3=s800-c-k-c0x00ffffff-no-rj",
       "youtube": "https://www.youtube.com/channel/UC1YyTun5pwxRiWE4QRUHUDg",
       "signals": [
@@ -253,7 +250,7 @@
       "channelId": "UCV-jEZYnO5O4mtTKT6uabeA",
       "name": "美波あろえ🧸🪽 #新人Vtuber",
       "description": "12/24 2D化デビューの美波あろえです！\n今までの姿ではなく動くあろえを見てってください～～✨\n",
-      "subs": 344,
+      "subs": 345,
       "avatar": "https://yt3.ggpht.com/_VVRPW9PqEZEQ6Y6ZVKcTbMA-XK0QZmrGtXEtV0iikeIZBx2UxPLiUTwF8lGEPHj5lhBXcL7og=s800-c-k-c0x00ffffff-no-rj",
       "youtube": "https://www.youtube.com/channel/UCV-jEZYnO5O4mtTKT6uabeA",
       "signals": [
@@ -266,7 +263,7 @@
       "channelId": "UCLhGUEAiI5Wd3S77XIQt2ag",
       "name": "夜乃ひより 　#新人Vtuber",
       "description": "欲しいものリスト　https://x.gd/t2fX5\nファンマーク：☀️🌙🐣\nハスキーボイス女子です\nYouTubeで夜はスト6ランクマ配信\nやってます✨\n遊びに来てくださいね♡\n\nタバコ吸いません\nお酒飲めません\nギャンブルしません\n\n歌の練習します\n作詞作曲やります\nでも雑談が得意すぎて朝廷に雑談帝王の二つ名を与えられました（嘘です）\n\nリスナー名（ファンネーム）＝　【 ひよぴよ団 】\n\n",
-      "subs": 659,
+      "subs": 660,
       "avatar": "https://yt3.ggpht.com/DRQus0ZLTWHb5ZY6gevalzM17WadJYsztruKXkL6jl56mHmRjbvXTqZbpG-obLoYtHGSMnkzXCI=s800-c-k-c0x00ffffff-no-rj",
       "youtube": "https://www.youtube.com/channel/UCLhGUEAiI5Wd3S77XIQt2ag",
       "signals": [
@@ -279,7 +276,7 @@
       "channelId": "UCRSIh3FCzrU2Ka2203D9j1A",
       "name": "常花 レン.TKHNR【個人勢VTuber】",
       "description": "唱歌｜繪畫｜雜談｜遊戲｜配音｜學生V\n📨合作洽談請直接私訊📭\n請大家多多支持『常花憐Tokohana』吧🫡✨\n-\n💬意外來到人類世界的白山茶花（16.）\n被相關單位介入而必須\n開啟地獄普高生活…！TT\n-\n🗓️YT正式啟動時間：10/18\n🗓️第一個V皮啟用日期：10/16\n",
-      "subs": 863,
+      "subs": 870,
       "avatar": "https://yt3.ggpht.com/mJSK2TT_quIlsumjaGxD6PGhfHHn5g2ShauEeINY4DYO66RLGVrQ0RVyp0YrmrZaVw3zI_s3rg=s800-c-k-c0x00ffffff-no-rj",
       "youtube": "https://www.youtube.com/channel/UCRSIh3FCzrU2Ka2203D9j1A",
       "signals": [
