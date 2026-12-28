@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:53:01.083914+00:00",
+  "updatedAt": "2026-12-28T22:38:21.092585+00:00",
   "creators": [
     {
       "name": "雪明みてん@道産子VTuber",
@@ -9,16 +9,16 @@
       "avatar": "https://yt3.ggpht.com/yq04JxwFlEfiYRYcV-pv9ajvZO6qvwQzWHcSr5Mxmny0zfDqN5zr5veqm65Agy4r_NtBAxD-hA=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "n-6HVX3Dgxk",
+          "title": "【 #歌枠 】2026年ラスト！配信納め！来年もよろしく！良いお年を！【 #karaoke  #雪明みてん #新人Vtuber 】",
+          "thumbnail": "https://i.ytimg.com/vi/n-6HVX3Dgxk/hqdefault.jpg?v=6b2e499b",
+          "publishedAt": "2026-12-28T13:01:13Z"
+        },
+        {
           "id": "1Hjd4C7xENY",
           "title": "【 #歌枠 】はっぴーめりくり！【 #karaoke  #雪明みてん #新人Vtuber 】",
           "thumbnail": "https://i.ytimg.com/vi/1Hjd4C7xENY/hqdefault.jpg",
           "publishedAt": "2026-12-26T01:36:51Z"
-        },
-        {
-          "id": "n-6HVX3Dgxk",
-          "title": "【 #歌枠 】2026年ラスト！配信納め！来年もよろしく！良いお年を！【 #karaoke  #雪明みてん #新人Vtuber 】",
-          "thumbnail": "https://i.ytimg.com/vi/n-6HVX3Dgxk/hqdefault.jpg?v=6b2e499b",
-          "publishedAt": "2026-12-25T10:46:14Z"
         },
         {
           "id": "m5z-E8qCUq8",
@@ -79,16 +79,7 @@
       ],
       "live": false,
       "liveBroadcast": null,
-      "upcoming": [
-        {
-          "id": "n-6HVX3Dgxk",
-          "title": "【 #歌枠 】2026年ラスト！配信納め！来年もよろしく！良いお年を！【 #karaoke  #雪明みてん #新人Vtuber 】",
-          "thumbnail": "https://i.ytimg.com/vi/n-6HVX3Dgxk/hqdefault.jpg?v=6b2e499b",
-          "scheduledStartTime": "2026-12-28T11:00:00Z",
-          "actualStartTime": null,
-          "concurrentViewers": null
-        }
-      ]
+      "upcoming": []
     },
     {
       "name": "天城リクト | Amagi Rikuto",
